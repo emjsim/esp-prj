@@ -1,0 +1,1023 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+!s11e vcom 2023.2 2023.04, Apr 11 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/ems2373/esp-prj-2/logic_reference/sim
+Ebypassable_queue
+Z1 w1772303039
+Z2 DPx4 ieee 15 std_logic_arith 0 22 B[jVX6I8iRX2o6WYW0BB>3
+Z3 DPx4 ieee 18 std_logic_unsigned 0 22 o4hn5gYc0WVo72BSL@Ta50
+Z4 DPx3 std 6 textio 0 22 LS[?81n5ZHWBI9JkBZTV<2
+Z5 DPx4 ieee 14 std_logic_1164 0 22 6<US`=mgl_dFdCEFF7J=m1
+!i122 4
+R0
+Z6 8../dut_sync/bypassable_queue.vhd
+Z7 F../dut_sync/bypassable_queue.vhd
+l0
+Z8 L19 1
+Vad3>44k^EfeK?k1glL]nN1
+!s100 L4X>eL]Cl4UfhCf47MK>?0
+Z9 OP;C;2023.2;77
+31
+Z10 !s110 1772320175
+!i10b 1
+Z11 !s108 1772320175.000000
+Z12 !s90 -quiet|-93|../dut_sync/bypassable_queue.vhd|../dut_sync/fifo1.vhd|../dut_sync/fifo2.vhd|../dut_sync/fifo.vhd|../dut_sync/inferred_async_fifo.vhd|../dut_sync/nobypassable_queue.vhd|../dut_sync/noc_xy.vhd|../dut_sync/router.vhd|../dut_sync/routing_engine.vhd|../dut_sync/rtr_arbitration_engine.vhd|../dut_sync/sync_wrap.vhd|
+Z13 !s107 ../dut_sync/sync_wrap.vhd|../dut_sync/rtr_arbitration_engine.vhd|../dut_sync/routing_engine.vhd|../dut_sync/router.vhd|../dut_sync/noc_xy.vhd|../dut_sync/nobypassable_queue.vhd|../dut_sync/inferred_async_fifo.vhd|../dut_sync/fifo.vhd|../dut_sync/fifo2.vhd|../dut_sync/fifo1.vhd|../dut_sync/bypassable_queue.vhd|
+!i113 1
+Z14 o-quiet -93
+Z15 tShow_source 1 Show_Warning3 0 Show_Warning5 0 Explicit 1 CvgOpt 0
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 16 bypassable_queue 0 22 ad3>44k^EfeK?k1glL]nN1
+!i122 4
+l90
+L44 103
+VY06fIg]KU8abP0IBVOFa[0
+!s100 <[dH0?5LNZ^_G9K9_4>090
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Efifo0
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z16 8../dut_sync/fifo.vhd
+Z17 F../dut_sync/fifo.vhd
+l0
+R8
+V_G_;RX<XD8dKG_^PL=1_N2
+!s100 Li@b;mN2P2]9o^P95In4K3
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 5 fifo0 0 22 _G_;RX<XD8dKG_^PL=1_N2
+!i122 4
+l49
+L40 89
+V6a7WFzZF0;lHi9]?iCEfS1
+!s100 GG_kWBcQIBRV^E[gi<gX_0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Efifo1
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z18 8../dut_sync/fifo1.vhd
+Z19 F../dut_sync/fifo1.vhd
+l0
+R8
+VH7DQQPfSz7lW0A=O]Dg`[2
+!s100 HYOkAR:z[N1G6hhbLQ@Ez0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 5 fifo1 0 22 H7DQQPfSz7lW0A=O]Dg`[2
+!i122 4
+l43
+L37 39
+Vc_l<UNS4^=9feMK0Lj`go1
+!s100 F5RldXP5feDVlNl<ClBNP0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Efifo2
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z20 8../dut_sync/fifo2.vhd
+Z21 F../dut_sync/fifo2.vhd
+l0
+R8
+VUXP?zcaR2BIEYEO]en:^T1
+!s100 U@LC_GKM:M1[zD3b:I[h80
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 5 fifo2 0 22 UXP?zcaR2BIEYEO]en:^T1
+!i122 4
+l51
+L42 91
+V]W<EDLQAG]k@]b;Y0bh]G0
+!s100 XZb]nogA^I=>QM=J;WcAb0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+vgen
+2../traffig_gen/gen.sv
+Z22 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R10
+!i10b 1
+!s100 44KXbAFZOhRMkL_:W3eM<0
+IDOg>:_7lU0Xbm<4bz0G8J0
+S1
+R0
+Z23 w1772303064
+8../traffig_gen/gen.sv
+F../traffig_gen/gen.sv
+!i122 6
+L0 2 749
+Z24 VDg1SIo80bB@j0V0VzS_@n1
+Z25 OP;L;2023.2;77
+r1
+!s85 0
+31
+R11
+!s107 ../traffig_gen/gen.sv|
+!s90 -sv|-quiet|-suppress|2583|../traffig_gen/gen.sv|
+!i113 1
+Z26 o-suppress 2583 -quiet -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z27 tCvgOpt 0
+Pgenram_pkg
+Z28 DPx4 ieee 11 numeric_std 0 22 F8@]:i<mFK7<TjIzKcTGi0
+R4
+R5
+!i122 0
+R1
+R0
+Z29 8../dut_sync/pkg/genram_pkg.vhd
+Z30 F../dut_sync/pkg/genram_pkg.vhd
+l0
+L43 152
+Z31 VnB81K;R2oPK^^`e^5E?fB2
+!s100 _;OE_a3UX;XI[=]N?bWBi2
+R9
+31
+b1
+R10
+!i10b 1
+R11
+Z32 !s90 -quiet|-93|-mixedsvvh|../dut_sync/pkg/genram_pkg.vhd|../dut_sync/pkg/nocpackage.vhd|../dut_sync/pkg/sldcommon.vhd|
+Z33 !s107 ../dut_sync/pkg/sldcommon.vhd|../dut_sync/pkg/nocpackage.vhd|../dut_sync/pkg/genram_pkg.vhd|
+!i113 1
+Z34 o-quiet -93 -mixedsvvh
+R15
+Bbody
+Z35 DPx4 work 10 genram_pkg 0 22 nB81K;R2oPK^^`e^5E?fB2
+R28
+R4
+R5
+!i122 0
+l0
+L196 29
+V<fHf0`fX6FJI<aYTz:Vm71
+!s100 ;:12f;_8Rz[:mCR3OkKEB3
+R9
+31
+R10
+!i10b 1
+R11
+R32
+R33
+!i113 1
+R34
+R15
+Xgenram_pkg__mti__sv__equiv__implct__pack
+R30
+InB81K;R2oPK^^`e^5E?fB2
+R31
+2/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exempt9NFY1r
+R22
+R10
+!i10b 1
+!s100 R27aB`c03AhPNj=1>Ngzd2
+S1
+R0
+Z36 w1772320175
+8/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exempt9NFY1r
+!i122 1
+Z37 L0 1 0
+R25
+r1
+!s85 0
+31
+R11
+!s107 /home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exempt9NFY1r|
+!s90 -sv|-quiet|/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exempt9NFY1r|-work|work|-suppress|12110|-nolock|
+!i113 1
+Z38 o-suppress 12110 -quiet -sv -work work -nolock -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R27
+Einferred_async_fifo
+R1
+R35
+R28
+R4
+R5
+!i122 4
+R0
+Z39 8../dut_sync/inferred_async_fifo.vhd
+Z40 F../dut_sync/inferred_async_fifo.vhd
+l0
+L33 1
+VPSL?Rd39YG3HEXT69z]<11
+!s100 MbhXM][VFiMjo69c<i=1F2
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Asyn
+R35
+R28
+R4
+R5
+DEx4 work 19 inferred_async_fifo 0 22 PSL?Rd39YG3HEXT69z]<11
+!i122 4
+l103
+L58 171
+VTZzYl:QzaoNTEJmTB7Df;2
+!s100 BOgoaW`QEQ[f9T]]_o3Ug0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+vlookahead_router
+Z41 2../dut_sync/router/lookahead_router_multicast.sv|../dut_sync/router/lookahead_router.sv|../dut_sync/router/lookahead_router_wrapper.sv|../dut_sync/router/lookahead_routing_multicast.sv|../dut_sync/router/lookahead_routing.sv
+R22
+Z42 DXx4 work 3 noc 0 22 g61ST1:[En[ekNNWg4AT>0
+R10
+!i10b 1
+!s100 2[;MJNfCnn:oW:P1XNgGB3
+I5Bjc6[LGbQ9zmbAUQ2_V<3
+S1
+R0
+R23
+8../dut_sync/router/lookahead_router.sv
+F../dut_sync/router/lookahead_router.sv
+!i122 10
+L0 53 450
+R24
+R25
+r1
+!s85 0
+31
+R11
+!s107 ../dut_sync/router/lookahead_routing.sv|../dut_sync/router/lookahead_routing_multicast.sv|../dut_sync/router/lookahead_router_wrapper.sv|../dut_sync/router/lookahead_router.sv|../dut_sync/router/lookahead_router_multicast.sv|
+Z43 !s90 -sv|-quiet|-suppress|2583|../dut_sync/router/lookahead_router_multicast.sv|../dut_sync/router/lookahead_router.sv|../dut_sync/router/lookahead_router_wrapper.sv|../dut_sync/router/lookahead_routing_multicast.sv|../dut_sync/router/lookahead_routing.sv|
+!i113 1
+R26
+R27
+vlookahead_router_multicast
+R41
+R22
+R42
+R10
+!i10b 1
+!s100 Im;cbDheEjPXIczf6>cQJ0
+I8dWF`TB=]b3`^>0bYXM550
+S1
+R0
+R23
+8../dut_sync/router/lookahead_router_multicast.sv
+F../dut_sync/router/lookahead_router_multicast.sv
+!i122 10
+L0 3 573
+R24
+R25
+r1
+!s85 0
+31
+R11
+Z44 !s107 ../dut_sync/router/lookahead_routing.sv|../dut_sync/router/lookahead_routing_multicast.sv|../dut_sync/router/lookahead_router_wrapper.sv|../dut_sync/router/lookahead_router.sv|../dut_sync/router/lookahead_router_multicast.sv|
+R43
+!i113 1
+R26
+R27
+vlookahead_router_wrapper
+R41
+R22
+R42
+R10
+!i10b 1
+!s100 A7^bF5M^<Uccc7^Q8:=b11
+I]Xa_H0]0@m;5M<SN?L44h3
+S1
+R0
+R23
+8../dut_sync/router/lookahead_router_wrapper.sv
+F../dut_sync/router/lookahead_router_wrapper.sv
+!i122 10
+L0 1 90
+R24
+R25
+r1
+!s85 0
+31
+R11
+R44
+R43
+!i113 1
+R26
+R27
+vlookahead_routing
+R41
+R22
+R42
+R10
+!i10b 1
+!s100 dYQQJN`N_=4ZbEGS^6;2_2
+ISJ[S;6V[NN7N48hNlO7XD2
+S1
+R0
+R1
+8../dut_sync/router/lookahead_routing.sv
+F../dut_sync/router/lookahead_routing.sv
+!i122 10
+L0 27 82
+R24
+R25
+r1
+!s85 0
+31
+R11
+R44
+R43
+!i113 1
+R26
+R27
+vlookahead_routing_multicast
+R41
+R22
+R42
+R10
+!i10b 1
+!s100 2EQ2T;VMg?8@FBVn5n>0G1
+IBIzU@9Hk[>40]2c2g7l8d1
+S1
+R0
+R23
+8../dut_sync/router/lookahead_routing_multicast.sv
+F../dut_sync/router/lookahead_routing_multicast.sv
+!i122 10
+L0 7 163
+R24
+R25
+r1
+!s85 0
+31
+R11
+R44
+R43
+!i113 1
+R26
+R27
+Enobypassable_queue
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z45 8../dut_sync/nobypassable_queue.vhd
+Z46 F../dut_sync/nobypassable_queue.vhd
+l0
+R8
+VCA>fEO;GP18IDR@1bm][o3
+!s100 dk>[I7fRLMUXX9z9iRZOU3
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 18 nobypassable_queue 0 22 CA>fEO;GP18IDR@1bm][o3
+!i122 4
+l88
+L42 109
+V;7ID^2WoTQDk0[i7oBTbR0
+!s100 8WBc][2^C6IcNm;>ET4hb0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Xnoc
+2../dut_sync/router/noc_pkg.sv
+R22
+R10
+!i10b 1
+!s100 3QSOYifadBFM:k95NW]H_1
+Ig61ST1:[En[ekNNWg4AT>0
+S1
+R0
+R23
+8../dut_sync/router/noc_pkg.sv
+F../dut_sync/router/noc_pkg.sv
+!i122 8
+L0 3 0
+Vg61ST1:[En[ekNNWg4AT>0
+R25
+r1
+!s85 0
+31
+R11
+!s107 ../dut_sync/router/noc_pkg.sv|
+!s90 -sv|-quiet|-suppress|2583|../dut_sync/router/noc_pkg.sv|
+!i113 1
+R26
+R27
+Enoc_xy
+R23
+Z47 DPx4 work 10 nocpackage 0 22 ?zRm6Vn2?NBOYLJ<Df0O:0
+Z48 DPx4 work 9 sldcommon 0 22 h7WGi`NmGj:H^Zl:MJBZZ2
+R3
+R2
+R4
+R5
+!i122 4
+R0
+Z49 8../dut_sync/noc_xy.vhd
+Z50 F../dut_sync/noc_xy.vhd
+l0
+L34 1
+VP7n3Yf4OAbdgmJd]60A_f3
+!s100 jQNcFTNO<W?4Qzh5@cK6J2
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Aring
+R47
+R48
+R3
+R2
+R4
+R5
+DEx4 work 6 noc_xy 0 22 P7n3Yf4OAbdgmJd]60A_f3
+!i122 4
+l244
+L56 256
+VZi@K;^oMoXhkR_[^`ihnC2
+!s100 2W39@M7nio7]>DD[1S0Yc0
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Pnocpackage
+R4
+R5
+!i122 0
+R23
+R0
+Z51 8../dut_sync/pkg/nocpackage.vhd
+Z52 F../dut_sync/pkg/nocpackage.vhd
+l0
+L30 265
+Z53 V?zRm6Vn2?NBOYLJ<Df0O:0
+!s100 lJFC7Hi799[I8GSKHzb851
+R9
+31
+b1
+R10
+!i10b 1
+R11
+R32
+R33
+!i113 1
+R34
+R15
+Bbody
+R47
+R4
+R5
+!i122 0
+l0
+L296 126
+VH=k2L;U4`BZnMV<0`JS^O3
+!s100 Z3Dl7VOVbPzRQ^o;XkNLW1
+R9
+31
+R10
+!i10b 1
+R11
+R32
+R33
+!i113 1
+R34
+R15
+Xnocpackage__mti__sv__equiv__implct__pack
+R52
+I?zRm6Vn2?NBOYLJ<Df0O:0
+R53
+2/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptsx7Kbb
+R22
+R10
+!i10b 1
+!s100 ]HdV_ZWcG2`Y=Dj]^CjM12
+S1
+R0
+R36
+8/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptsx7Kbb
+!i122 2
+R37
+R25
+r1
+!s85 0
+31
+R11
+!s107 /home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptsx7Kbb|
+!s90 -sv|-quiet|/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptsx7Kbb|-work|work|-suppress|12110|-nolock|
+!i113 1
+R38
+R27
+Erouter
+R23
+R48
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z54 8../dut_sync/router.vhd
+Z55 F../dut_sync/router.vhd
+l0
+L36 1
+VJ]bIn;n0SSM7:GfVKOYLj2
+!s100 Qo`Ya7REgWfR1>le6jI::3
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R48
+R2
+R3
+R4
+R5
+DEx4 work 6 router 0 22 J]bIn;n0SSM7:GfVKOYLj2
+!i122 4
+l105
+L71 62
+VmQEA2_iL9CR7^eM>DXWk80
+!s100 1L_HNoB?JaZ[[ja=3mamN3
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+vrouter_arbiter
+Z56 2../dut_sync/router/router_arbiter.sv|../dut_sync/router/router_fifo.sv|../dut_sync/router/router_mcast_arbiter.sv
+R22
+R10
+!i10b 1
+!s100 2ZG9`TQf?LmM[b;L`Yg@M1
+IF`6<R_PaX@5P7WT>7XYk61
+S1
+R0
+R1
+8../dut_sync/router/router_arbiter.sv
+F../dut_sync/router/router_arbiter.sv
+!i122 9
+L0 30 101
+R24
+R25
+r1
+!s85 0
+31
+R11
+Z57 !s107 ../dut_sync/router/router_mcast_arbiter.sv|../dut_sync/router/router_fifo.sv|../dut_sync/router/router_arbiter.sv|
+Z58 !s90 -sv|-quiet|-suppress|2583|../dut_sync/router/router_arbiter.sv|../dut_sync/router/router_fifo.sv|../dut_sync/router/router_mcast_arbiter.sv|
+!i113 1
+R26
+R27
+vrouter_fifo
+R56
+R22
+R10
+!i10b 1
+!s100 ILSH1V7ickfDBBmCCJgSo0
+I`gR;L?RW1SK6S6Umzg1AH2
+S1
+R0
+R1
+8../dut_sync/router/router_fifo.sv
+F../dut_sync/router/router_fifo.sv
+!i122 9
+L0 27 113
+R24
+R25
+r1
+!s85 0
+31
+R11
+R57
+R58
+!i113 1
+R26
+R27
+vrouter_mcast_arbiter
+R56
+R22
+R10
+!i10b 1
+!s100 ULJz;mjh4>n^DSMO00B6M1
+IP>BWY@8A175XMK<ln=]TA2
+S1
+R0
+R23
+8../dut_sync/router/router_mcast_arbiter.sv
+F../dut_sync/router/router_mcast_arbiter.sv
+!i122 9
+L0 9 177
+R24
+R25
+r1
+!s85 0
+31
+R11
+R57
+R58
+!i113 1
+R26
+R27
+Erouting_engine
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z59 8../dut_sync/routing_engine.vhd
+Z60 F../dut_sync/routing_engine.vhd
+l0
+L20 1
+V=l:UfIUCk<KGnfmLKSZ^<1
+!s100 YalVM971;f9@3Y91eNFT^2
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 14 routing_engine 0 22 =l:UfIUCk<KGnfmLKSZ^<1
+!i122 4
+l52
+L42 134
+VoJd_?GoEQc?JFQEz]O2Te3
+!s100 MZVga[k@AaSD5SB]8LQlG1
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Ertr_arbitration_engine
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z61 8../dut_sync/rtr_arbitration_engine.vhd
+Z62 F../dut_sync/rtr_arbitration_engine.vhd
+l0
+L9 1
+V^mdiM6fTZQ:UdhW]T=IP>1
+!s100 B]C;d63QNGd<c>:R=W]cL1
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Abehavior
+R2
+R3
+R4
+R5
+DEx4 work 22 rtr_arbitration_engine 0 22 ^mdiM6fTZQ:UdhW]T=IP>1
+!i122 4
+l50
+L28 89
+V@dR9J@Rb;N>Jj5:6bOD3a0
+!s100 <khiOWJfaX<:kJ^]>bUe03
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Psldcommon
+R4
+R5
+!i122 0
+R1
+R0
+Z63 8../dut_sync/pkg/sldcommon.vhd
+Z64 F../dut_sync/pkg/sldcommon.vhd
+l0
+L13 19
+Z65 Vh7WGi`NmGj:H^Zl:MJBZZ2
+!s100 BiDo:OCValEKcaTm>bO?g3
+R9
+31
+b1
+R10
+!i10b 1
+R11
+R32
+R33
+!i113 1
+R34
+R15
+Bbody
+R48
+R4
+R5
+!i122 0
+l0
+L33 12
+VCeD]K:M:iHJRgH<F^<4_40
+!s100 JM`l>07SOcMi1[?>3fP>;0
+R9
+31
+R10
+!i10b 1
+R11
+R32
+R33
+!i113 1
+R34
+R15
+Xsldcommon__mti__sv__equiv__implct__pack
+R64
+Ih7WGi`NmGj:H^Zl:MJBZZ2
+R65
+2/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptoeiy3B
+R22
+R10
+!i10b 1
+!s100 G4fGYMgN<YIOCA`4FbRkA2
+S1
+R0
+R36
+8/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptoeiy3B
+!i122 3
+R37
+R25
+r1
+!s85 0
+31
+R11
+!s107 /home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptoeiy3B|
+!s90 -sv|-quiet|/home/ems2373/esp-prj-2/logic_reference/sim/work/_data/exemptoeiy3B|-work|work|-suppress|12110|-nolock|
+!i113 1
+R38
+R27
+Esync_wrap
+R23
+R47
+R48
+R3
+R2
+R4
+R5
+!i122 4
+R0
+Z66 8../dut_sync/sync_wrap.vhd
+Z67 F../dut_sync/sync_wrap.vhd
+l0
+L11 1
+VX?OGgf8k^@P5h9EeLHE9;2
+!s100 [1YAWY2LdQWKaRe]h@3AW2
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+Artl
+R47
+R48
+R3
+R2
+R4
+R5
+DEx4 work 9 sync_wrap 0 22 X?OGgf8k^@P5h9EeLHE9;2
+!i122 4
+l64
+L33 64
+V=1Xh[X<T;Ajj@KbjZD@z<3
+!s100 o5S_4mPn?eDo<kBgOXJ7;3
+R9
+31
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 1
+R14
+R15
+vtb
+2../traffig_gen/tb.sv
+R22
+R10
+!i10b 1
+!s100 7gTRgk1[aA4]^<:=aEeS30
+IK<MkV;E<;iZY`D3J5LI8R1
+S1
+R0
+R1
+8../traffig_gen/tb.sv
+F../traffig_gen/tb.sv
+!i122 7
+L0 4 57
+R24
+R25
+r1
+!s85 0
+31
+R11
+!s107 ../traffig_gen/tb.sv|
+!s90 -sv|-quiet|-suppress|2583|../traffig_gen/tb.sv|
+!i113 1
+R26
+R27
+vuart
+2../uart/uart.v
+R10
+!i10b 1
+!s100 V;BELggRHeRMM0ok[OR?a1
+IAWzbXWLU[j@Sk0M>OF3;:3
+R0
+R1
+8../uart/uart.v
+F../uart/uart.v
+!i122 5
+L0 24 190
+R24
+R25
+r1
+!s85 0
+31
+R11
+!s107 ../uart/uart.v|
+!s90 -quiet|../uart/uart.v|
+!i113 1
+o-quiet -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R27

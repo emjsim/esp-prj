@@ -1,0 +1,6 @@
+[submodule "logic_reference"]
+	path = logic_reference
+	url = https://github.com/garvitvy18/noc-tb.git
+[submodule "platform_build"]
+	path = platform_build
+	url = https://github.com/garvitvy18/esp.git
